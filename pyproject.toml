@@ -1,0 +1,15 @@
+[project]
+name = "yuno"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [{ name = "taki", email = "ttakiwakii@gmail.com" }]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-genai>=3.6.1",
+    "python-dateutil>=4.0.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pkgs"]

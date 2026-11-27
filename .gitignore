@@ -1,0 +1,14 @@
+# OS / Editor Items
+.DS_Store
+.zed/
+
+# Python
+__pycache__/
+.venv/
+test/
+
+# Secrets
+.env
+
+# Extra
+todo.md
