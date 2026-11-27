@@ -1,3 +1,3 @@
 # yuno
 
-wip ai desk companion
+wip 24/7 ai desk companion
