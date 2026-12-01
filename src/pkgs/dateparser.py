@@ -121,7 +121,7 @@ def traverse_dict(split_phrase, dict):
                 return i
 
 
-def resolve_date(when_phrase, today):
+def resolve_date(when_phrase, today) -> dt.date:
     split_phrase = when_phrase.split(" ")
 
     # Phrase Flags
@@ -157,6 +157,6 @@ def resolve_date(when_phrase, today):
 
 
 if __name__ == "__main__":
-    # today = dt.date.today()
-    today = dt.date(2026, 11, 23)
-    print(resolve_date("november 20", today))
+    today = dt.date.today()
+    # today = dt.date(2026, 11, 23)
+    print(resolve_date("december 12", today))

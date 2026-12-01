@@ -1,8 +1,6 @@
 # llm.py
-import os
 from dataclasses import dataclass
 
-from dotenv import load_dotenv
 from google import genai
 
 import config
@@ -15,8 +13,7 @@ class AskResult:
     error: int | None = None
 
 
-load_dotenv()
-client = genai.Client(api_key=os.getenv("GEMINI-API-KEY"))
+client = genai.Client(api_key=config.GEMINI_API_KEY)
 
 
 def ask_model(prompt):
@@ -28,4 +25,4 @@ def ask_model(prompt):
 
 
 if __name__ == "__main__":
-    print(ask_model("How many r's are there in strawberry").content)
+    print(ask_model("who is json").content)

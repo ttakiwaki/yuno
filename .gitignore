@@ -9,6 +9,7 @@ test/
 
 # Secrets
 .env
+secrets/
 
 # Extra
 todo.md
