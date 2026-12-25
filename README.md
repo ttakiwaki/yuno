@@ -8,7 +8,9 @@ wip 24/7 opinionated ai desk companion
 - gtfs data parsing
 - personal memory db
 - pc remote control
-- music player??
+- music player -> ytdlp
+- sftp
+- rag for smarter answers
 
 #### completed:
 

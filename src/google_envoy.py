@@ -1,7 +1,6 @@
 # google_envoy.py
 
 import datetime as dt
-import re
 
 from google.auth.transport.requests import AuthorizedSession
 from google.oauth2 import service_account

@@ -1,4 +1,5 @@
 # config.py
+
 import os
 from pathlib import Path
 
@@ -14,9 +15,15 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 ENV_PATH = PROJECT_ROOT / "secrets" / ".env"
 load_dotenv(dotenv_path=ENV_PATH)
 
+# Development Variables
+TEST_PATH = PROJECT_ROOT / "test"
+
 # Google Variables
 CALENDAR_ID = os.getenv("CALENDAR_ID")
 SERVICE_ACCOUNT_KEY = (
     PROJECT_ROOT / "secrets" / str(os.getenv("GOOGLE_SERVICE_ACCOUNT"))
 )
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+
+# User-set Variables
+AUTO_FALLBACK = True
